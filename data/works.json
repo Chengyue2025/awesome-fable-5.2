@@ -1,0 +1,124 @@
+[
+  {
+    "title": "Saltline",
+    "creator": "felixrieseberg",
+    "category": "game",
+    "summary": "Rainy container-port FPS. Author reported one prompt, about 8 hours, about $550; models, sounds, and textures generated in code.",
+    "play": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+    "source": "https://github.com/realcodebear/saltline-fable-5.2",
+    "post": "https://x.com/felixrieseberg/status/2119925633564463609"
+  },
+  {
+    "title": "Starry Nightrider",
+    "creator": "ebbyamir",
+    "category": "game",
+    "summary": "Bicycle ride through Van Gogh's The Starry Night.",
+    "play": "https://starrynightrider.com",
+    "post": "https://x.com/ebbyamir/status/2120284261089673376"
+  },
+  {
+    "title": "Uno com Escada",
+    "creator": "ViktorKav",
+    "category": "game",
+    "summary": "A 1996 Uno with a ladder on the roof, one circuit in a single page.",
+    "play": "https://viktorkav.com.br/apoio/uno-com-escada/fable/",
+    "post": "https://x.com/ViktorKav/status/2122647483281015155"
+  },
+  {
+    "title": "Oil Paint",
+    "creator": "BlendiByl",
+    "category": "game",
+    "summary": "Autumn forest rendered as roughly 1.5 million brush strokes a frame in the browser.",
+    "play": "https://patch.gg/blendi/oil-paint",
+    "post": "https://x.com/BlendiByl/status/2120341251178594532"
+  },
+  {
+    "title": "Small Magic",
+    "creator": "BlendiByl",
+    "category": "game",
+    "summary": "First-person spell sandbox built in a day, without external models or textures.",
+    "play": "https://patch.gg/play/blendi/small-magic",
+    "post": "https://x.com/BlendiByl/status/2121594536153718972"
+  },
+  {
+    "title": "CROSSTOWN",
+    "creator": "mattshumer_",
+    "category": "game",
+    "summary": "Manhattan as a browser open world.",
+    "play": "https://nyc.somethingbig.ai/",
+    "post": "https://x.com/mattshumer_/status/2123134336891318350"
+  },
+  {
+    "title": "HEAT",
+    "creator": "AravSrinivas",
+    "category": "game",
+    "summary": "Neon 1986 Miami driving game with a custom WebGL2 renderer and no external assets.",
+    "play": "https://heat.pplx.app/",
+    "post": "https://x.com/AravSrinivas/status/2122338465648103676"
+  },
+  {
+    "title": "What the Water Keeps",
+    "creator": "kevin_t_ngo",
+    "category": "game",
+    "summary": "Lantern-lit boat ride through eight dreamlike worlds.",
+    "play": "https://what-the-water-keeps.vercel.app/",
+    "post": "https://x.com/kevin_t_ngo/status/2119868968307695818"
+  },
+  {
+    "title": "Gilt & Gutter",
+    "creator": "kevin_t_ngo",
+    "category": "game",
+    "summary": "1v1 first-person shooter in a gilded arcade hall.",
+    "play": "https://gilt-and-gutter.vercel.app",
+    "post": "https://x.com/kevin_t_ngo/status/2119900487688622171"
+  },
+  {
+    "title": "Mist-Locked Gate",
+    "creator": "op7418",
+    "category": "game",
+    "summary": "Wuxia action in a snowy mountain shrine, one HTML file, one afternoon.",
+    "play": "https://op7418.github.io/guizang-game-skill/",
+    "post": "https://x.com/op7418/status/2120694045299327187"
+  },
+  {
+    "title": "I Would Have Gotten Away With It",
+    "creator": "emollick",
+    "category": "game",
+    "summary": "You play the villain of Grimsby Manor and try to scare off the investigators.",
+    "play": "https://i-would-have-gotten-away-with-it.netlify.app",
+    "post": "https://x.com/emollick/status/2119876449494540554"
+  },
+  {
+    "title": "Tidewright",
+    "creator": "felixrieseberg",
+    "category": "game",
+    "summary": "Sail a stormy night sea and relight the lighthouses.",
+    "play": "https://claude.ai/artifact/JTgyEMn7sn1q2riWrMb7D4",
+    "post": "https://x.com/felixrieseberg/status/2119867839033352596"
+  },
+  {
+    "title": "The Waking River",
+    "creator": "flxrnc",
+    "category": "game",
+    "summary": "A golden boat through five worlds that wake as you pass. Creator published the prompt as a PDF.",
+    "play": "https://rivergame-kappa.vercel.app",
+    "post": "https://x.com/flxrnc/status/2120494277528580110",
+    "prompt": "https://drive.google.com/file/d/1P-t5me9yKRK9JjiAZlEfCfpacSv6cjM6/view"
+  },
+  {
+    "title": "Papertrails",
+    "creator": "xikhar",
+    "category": "game",
+    "summary": "A paper figure walks while the landscape folds up like a pop-up book.",
+    "play": "https://xikhar.github.io/papertrails/",
+    "post": "https://x.com/xikhar/status/2122682962647122403"
+  },
+  {
+    "title": "Mirror Earth",
+    "creator": "mattshumer_",
+    "category": "scene",
+    "summary": "Voxel Earth in the browser, with weather that tracks the real planet.",
+    "play": "https://www.spawn.co/@mattshumer/earth?room=local",
+    "post": "https://x.com/mattshumer_/status/2119877065701036047"
+  }
+]
